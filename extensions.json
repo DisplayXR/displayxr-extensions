@@ -164,9 +164,9 @@
   {
     "name": "XR_DXR_view_rig",
     "title": "View Rig",
-    "summary": "App declares a display or camera rig descriptor and consumes render-ready XrView{pose, fov}; the runtime owns the projection math — and, chained on the hand-joint locate, returns the joints in that same rig frame",
+    "summary": "App declares a display or camera rig descriptor and consumes render-ready XrView{pose, fov}; the runtime owns the projection math — and, chained on the hand-joint locate, returns the joints in that same rig frame; an opt-in flag lets the declared rig follow the runtime's navigation",
     "group": "rendering",
-    "specVersion": 5,
+    "specVersion": 6,
     "header": "include/openxr/XR_DXR_view_rig.h",
     "specUrl": "https://github.com/DisplayXR/displayxr-runtime/blob/main/docs/specs/extensions/XR_DXR_view_rig.md"
   },
